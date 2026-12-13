@@ -6,8 +6,8 @@
     "icon_url": "https://storage.googleapis.com/crazy_rebelion/hentaijk/hentaijk.png"
   },
   "update_config": {
-    "is_update_available": false,
-    "force_update": false,
+    "is_update_available": true,
+    "force_update": true,
     "latest_version": "1.1.2",
     "update_message": "Hemos corregido los bugs reportados, actualiza ya",
     "download_url": "https://hentaijk.app/",
@@ -16,7 +16,7 @@
       "armeabi-v7a": "https://github.com/skizofrenksdev/hentaijk_app/releases/download/v1.1.2-7/hentai-1.1.2-7-armeabi-v7a.apk",
       "x86_64": "https://github.com/skizofrenksdev/hentaijk_app/releases/download/v1.1.2-7/hentai-1.1.2-7-x86_64.apk"
     },
-"sha256": {
+    "sha256": {
       "arm64-v8a": "F95D6A3D673B70FFAA6E27C26DBEA800DFAE28BC58629D035E91B86E69D1D16E",
       "armeabi-v7a": "F49E47F5177AD41AAE15BF0B160CCE450DF8AB584A424A0B7014584EB542DC24",
       "x86_64": "35977C248B651F82C85E49DCBEF3BFF3395B51BECD267BEA30F49CFE1A5D12F1"
